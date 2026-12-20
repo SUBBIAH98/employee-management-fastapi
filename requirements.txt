@@ -1,0 +1,8 @@
+﻿fastapi[standard]
+sqlalchemy>=2.0
+pydantic-settings
+psycopg[binary]
+pyjwt
+pwdlib[argon2]
+pytest
+httpx

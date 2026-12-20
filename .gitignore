@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Personal study notes & local DBs
+pythonstudy.md
+*.db
+*.sqlite3
+*.log
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
